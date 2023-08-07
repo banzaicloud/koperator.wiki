@@ -1,4 +1,5 @@
-# KafkaCluster API changes
+
+# Proposed KafkaCluster API changes
 
 ## Option 1
 
